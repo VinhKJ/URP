@@ -1,0 +1,352 @@
+[
+  {
+    "id": 1,
+    "question": "Trong một bữa tiệc, bạn:",
+    "choices": { "a": "Tương tác với nhiều người, kể cả người lạ", "b": "Chỉ tương tác với một vài người bạn quen" }
+  },
+  {
+    "id": 2,
+    "question": "Bạn thiên về:",
+    "choices": { "a": "Thực tế hơn là suy đoán", "b": "Suy đoán hơn là thực tế" }
+  },
+  {
+    "id": 3,
+    "question": "Điều gì tệ hơn:",
+    "choices": { "a": "Đầu óc 'trên mây'", "b": "Mắc kẹt trong 'lối mòn'" }
+  },
+  {
+    "id": 4,
+    "question": "Bạn ấn tượng hơn bởi:",
+    "choices": { "a": "Nguyên tắc", "b": "Cảm xúc" }
+  },
+  {
+    "id": 5,
+    "question": "Bạn bị thu hút hơn bởi điều gì:",
+    "choices": { "a": "Thuyết phục", "b": "Cảm động" }
+  },
+  {
+    "id": 6,
+    "question": "Bạn thích làm việc:",
+    "choices": { "a": "Theo thời hạn (deadline)", "b": "Bất cứ khi nào có hứng" }
+  },
+  {
+    "id": 7,
+    "question": "Bạn có xu hướng lựa chọn:",
+    "choices": { "a": "Khá cẩn thận", "b": "Hơi bốc đồng" }
+  },
+  {
+    "id": 8,
+    "question": "Trong các bữa tiệc, bạn:",
+    "choices": { "a": "Ở lại muộn và càng lúc càng nhiều năng lượng", "b": "Về sớm và cảm thấy cạn kiệt năng lượng" }
+  },
+  {
+    "id": 9,
+    "question": "Bạn bị thu hút hơn bởi:",
+    "choices": { "a": "Người thực tế", "b": "Người giàu trí tưởng tượng" }
+  },
+  {
+    "id": 10,
+    "question": "Bạn quan tâm hơn đến:",
+    "choices": { "a": "Điều gì là thực tế", "b": "Điều gì là có thể" }
+  },
+  {
+    "id": 11,
+    "question": "Khi đánh giá người khác, bạn bị ảnh hưởng nhiều hơn bởi:",
+    "choices": { "a": "Luật lệ hơn là hoàn cảnh", "b": "Hoàn cảnh hơn là luật lệ" }
+  },
+  {
+    "id": 12,
+    "question": "Khi tiếp cận người khác, bạn có khuynh hướng:",
+    "choices": { "a": "Khách quan", "b": "Thiên về cá nhân" }
+  },
+  {
+    "id": 13,
+    "question": "Bạn là người:",
+    "choices": { "a": "Đúng giờ", "b": "Thong thả" }
+  },
+  {
+    "id": 14,
+    "question": "Bạn khó chịu hơn khi mọi thứ:",
+    "choices": { "a": "Chưa hoàn thành", "b": "Đã hoàn thành" }
+  },
+  {
+    "id": 15,
+    "question": "Trong các nhóm xã hội, bạn:",
+    "choices": { "a": "Luôn cập nhật tình hình của mọi người", "b": "Thường chậm tin tức" }
+  },
+  {
+    "id": 16,
+    "question": "Khi làm những việc thông thường, bạn có xu hướng:",
+    "choices": { "a": "Làm theo cách thông thường", "b": "Làm theo cách riêng của bạn" }
+  },
+  {
+    "id": 17,
+    "question": "Các nhà văn nên:",
+    "choices": { "a": "'Nói điều họ nghĩ và nghĩ điều họ nói'", "b": "Diễn đạt mọi thứ bằng cách sử dụng phép ẩn dụ" }
+  },
+  {
+    "id": 18,
+    "question": "Điều gì hấp dẫn bạn hơn:",
+    "choices": { "a": "Sự nhất quán trong suy nghĩ", "b": "Các mối quan hệ con người hòa hợp" }
+  },
+  {
+    "id": 19,
+    "question": "Bạn cảm thấy thoải mái hơn khi đưa ra:",
+    "choices": { "a": "Phán đoán logic", "b": "Phán đoán dựa trên giá trị" }
+  },
+  {
+    "id": 20,
+    "question": "Bạn muốn mọi thứ:",
+    "choices": { "a": "Được giải quyết và quyết định rõ ràng", "b": "Chưa được giải quyết và chưa quyết định" }
+  },
+  {
+    "id": 21,
+    "question": "Bạn có thể nói mình là người:",
+    "choices": { "a": "Nghiêm túc và quyết tâm", "b": "Dễ tính" }
+  },
+  {
+    "id": 22,
+    "question": "Khi gọi điện thoại, bạn:",
+    "choices": { "a": "Hiếm khi nghi ngờ rằng mọi thứ sẽ được nói ra", "b": "Tập dượt trước những gì bạn sẽ nói" }
+  },
+  {
+    "id": 23,
+    "question": "Sự thật:",
+    "choices": { "a": "'Tự nó nói lên tất cả'", "b": "Minh họa cho các nguyên tắc" }
+  },
+  {
+    "id": 24,
+    "question": "Những người có tầm nhìn xa:",
+    "choices": { "a": "Hơi phiền phức", "b": "Khá hấp dẫn" }
+  },
+  {
+    "id": 25,
+    "question": "Bạn thường là người:",
+    "choices": { "a": "Giữ một cái đầu lạnh", "b": "Có một trái tim ấm áp" }
+  },
+  {
+    "id": 26,
+    "question": "Điều gì tệ hơn:",
+    "choices": { "a": "Bất công", "b": "Tàn nhẫn" }
+  },
+  {
+    "id": 27,
+    "question": "Người ta có nên để các sự kiện xảy ra:",
+    "choices": { "a": "Bằng cách lựa chọn và chọn lọc cẩn thận", "b": "Một cách ngẫu nhiên và tình cờ" }
+  },
+  {
+    "id": 28,
+    "question": "Bạn cảm thấy tốt hơn về việc:",
+    "choices": { "a": "Đã mua một món đồ", "b": "Có quyền lựa chọn để mua" }
+  },
+  {
+    "id": 29,
+    "question": "Trong một tập thể, bạn:",
+    "choices": { "a": "Bắt đầu cuộc trò chuyện", "b": "Chờ người khác đến bắt chuyện" }
+  },
+  {
+    "id": 30,
+    "question": "Lẽ thường tình thì:",
+    "choices": { "a": "Hiếm khi đáng ngờ", "b": "Thường xuyên đáng ngờ" }
+  },
+  {
+    "id": 31,
+    "question": "Trẻ em thường không:",
+    "choices": { "a": "Tỏ ra đủ hữu ích", "b": "Vận dụng trí tưởng tượng của chúng đủ nhiều" }
+  },
+  {
+    "id": 32,
+    "question": "Khi ra quyết định, bạn cảm thấy thoải mái hơn với:",
+    "choices": { "a": "Các tiêu chuẩn", "b": "Các cảm xúc" }
+  },
+  {
+    "id": 33,
+    "question": "Bạn là người:",
+    "choices": { "a": "Cứng rắn hơn là dịu dàng", "b": "Dịu dàng hơn là cứng rắn" }
+  },
+  {
+    "id": 34,
+    "question": "Điều gì đáng ngưỡng mộ hơn:",
+    "choices": { "a": "Khả năng tổ chức và làm việc có phương pháp", "b": "Khả năng thích ứng và xoay sở" }
+  },
+  {
+    "id": 35,
+    "question": "Bạn đặt giá trị nhiều hơn vào việc:",
+    "choices": { "a": "Chắc chắn, xác định", "b": "Cởi mở" }
+  },
+  {
+    "id": 36,
+    "question": "Tương tác mới và không theo thói quen với người khác:",
+    "choices": { "a": "Kích thích và tiếp thêm năng lượng cho bạn", "b": "Làm bạn hao tổn năng lượng" }
+  },
+  {
+    "id": 37,
+    "question": "Bạn thường là:",
+    "choices": { "a": "Một người thực tế", "b": "Một người mơ mộng" }
+  },
+  {
+    "id": 38,
+    "question": "Bạn có nhiều khả năng:",
+    "choices": { "a": "Nhìn thấy người khác hữu ích như thế nào", "b": "Nhìn thấy cách người khác nhìn nhận vấn đề" }
+  },
+  {
+    "id": 39,
+    "question": "Điều gì thỏa mãn hơn:",
+    "choices": { "a": "Thảo luận kỹ lưỡng một vấn đề", "b": "Đạt được thỏa thuận về một vấn đề" }
+  },
+  {
+    "id": 40,
+    "question": "Điều gì chi phối bạn nhiều hơn:",
+    "choices": { "a": "Lý trí của bạn", "b": "Trái tim của bạn" }
+  },
+  {
+    "id": 41,
+    "question": "Bạn thoải mái hơn với công việc:",
+    "choices": { "a": "Có hợp đồng rõ ràng", "b": "Làm một cách tự do, không ràng buộc" }
+  },
+  {
+    "id": 42,
+    "question": "Bạn có xu hướng tìm kiếm:",
+    "choices": { "a": "Sự ngăn nắp, có trật tự", "b": "Bất cứ điều gì xuất hiện" }
+  },
+  {
+    "id": 43,
+    "question": "Bạn thích:",
+    "choices": { "a": "Nhiều bạn bè nhưng tiếp xúc ngắn gọn", "b": "Một vài người bạn thân nhưng tiếp xúc sâu sắc" }
+  },
+  {
+    "id": 44,
+    "question": "Bạn hành động dựa nhiều hơn vào:",
+    "choices": { "a": "Sự thật", "b": "Nguyên tắc" }
+  },
+  {
+    "id": 45,
+    "question": "Bạn quan tâm hơn đến:",
+    "choices": { "a": "Sản xuất và phân phối", "b": "Thiết kế và nghiên cứu" }
+  },
+  {
+    "id": 46,
+    "question": "Lời khen nào có giá trị hơn:",
+    "choices": { "a": "'Đây là một người rất logic.'", "b": "'Đây là một người rất tình cảm.'" }
+  },
+  {
+    "id": 47,
+    "question": "Bạn đánh giá cao hơn ở bản thân việc bạn là người:",
+    "choices": { "a": "Kiên định", "b": "Tận tụy" }
+  },
+  {
+    "id": 48,
+    "question": "Bạn thường thích hơn:",
+    "choices": { "a": "Tuyên bố cuối cùng và không thể thay đổi", "b": "Tuyên bố dự kiến và sơ bộ" }
+  },
+  {
+    "id": 49,
+    "question": "Bạn cảm thấy thoải mái hơn:",
+    "choices": { "a": "Sau khi đã ra quyết định", "b": "Trước khi ra quyết định" }
+  },
+  {
+    "id": 50,
+    "question": "Bạn:",
+    "choices": { "a": "Nói chuyện dễ dàng và dài dòng với người lạ", "b": "Thấy có ít điều để nói với người lạ" }
+  },
+  {
+    "id": 51,
+    "question": "Bạn có nhiều khả năng tin vào:",
+    "choices": { "a": "Kinh nghiệm của bạn", "b": "Linh cảm của bạn" }
+  },
+  {
+    "id": 52,
+    "question": "Bạn cảm thấy mình:",
+    "choices": { "a": "Thực tế hơn là khéo léo", "b": "Khéo léo hơn là thực tế" }
+  },
+  {
+    "id": 53,
+    "question": "Người nào đáng được khen ngợi hơn - một người có:",
+    "choices": { "a": "Lý trí rõ ràng", "b": "Cảm xúc mạnh mẽ" }
+  },
+  {
+    "id": 54,
+    "question": "Bạn có xu hướng nghiêng về việc:",
+    "choices": { "a": "Công bằng", "b": "Thông cảm" }
+  },
+  {
+    "id": 55,
+    "question": "Thường thì tốt hơn là:",
+    "choices": { "a": "Đảm bảo mọi thứ được sắp xếp", "b": "Cứ để mọi thứ diễn ra tự nhiên" }
+  },
+  {
+    "id": 56,
+    "question": "Trong các mối quan hệ, hầu hết mọi thứ nên:",
+    "choices": { "a": "Có thể thương lượng lại", "b": "Ngẫu nhiên và tùy hoàn cảnh" }
+  },
+  {
+    "id": 57,
+    "question": "Khi điện thoại reo, bạn:",
+    "choices": { "a": "Vội vàng chạy đến nhấc máy đầu tiên", "b": "Hy vọng người khác sẽ trả lời" }
+  },
+  {
+    "id": 58,
+    "question": "Bạn trân trọng hơn ở bản thân:",
+    "choices": { "a": "Ý thức mạnh mẽ về thực tế", "b": "Trí tưởng tượng sống động" }
+  },
+  {
+    "id": 59,
+    "question": "Bạn bị thu hút hơn bởi:",
+    "choices": { "a": "Những điều cơ bản, cốt lõi", "b": "Những sắc thái, ẩn ý" }
+  },
+  {
+    "id": 60,
+    "question": "Sai lầm nào có vẻ lớn hơn:",
+    "choices": { "a": "Quá đam mê", "b": "Quá khách quan" }
+  },
+  {
+    "id": 61,
+    "question": "Về cơ bản, bạn thấy mình là người:",
+    "choices": { "a": "Thực tế, cứng rắn", "b": "Tình cảm, mềm mỏng" }
+  },
+  {
+    "id": 62,
+    "question": "Tình huống nào hấp dẫn bạn hơn:",
+    "choices": { "a": "Có cấu trúc và lịch trình rõ ràng", "b": "Không có cấu trúc và lịch trình" }
+  },
+  {
+    "id": 63,
+    "question": "Bạn là người:",
+    "choices": { "a": "Theo khuôn khổ hơn là thất thường", "b": "Thất thường hơn là theo khuôn khổ" }
+  },
+  {
+    "id": 64,
+    "question": "Bạn có xu hướng:",
+    "choices": { "a": "Dễ tiếp cận", "b": "Hơi dè dặt" }
+  },
+  {
+    "id": 65,
+    "question": "Khi viết, bạn thích:",
+    "choices": { "a": "Cách diễn đạt theo nghĩa đen", "b": "Cách diễn đạt theo nghĩa bóng" }
+  },
+  {
+    "id": 66,
+    "question": "Điều gì khó hơn đối với bạn:",
+    "choices": { "a": "Đồng cảm với người khác", "b": "Tận dụng người khác" }
+  },
+  {
+    "id": 67,
+    "question": "Bạn mong muốn điều gì hơn cho bản thân:",
+    "choices": { "a": "Sự rõ ràng của lý trí", "b": "Sức mạnh của lòng trắc ẩn" }
+  },
+  {
+    "id": 68,
+    "question": "Sai lầm nào lớn hơn:",
+    "choices": { "a": "Cả tin, không phân biệt", "b": "Hay chỉ trích, phán xét" }
+  },
+  {
+    "id": 69,
+    "question": "Bạn thích:",
+    "choices": { "a": "Sự kiện được lên kế hoạch", "b": "Sự kiện không được lên kế hoạch" }
+  },
+  {
+    "id": 70,
+    "question": "Bạn có xu hướng:",
+    "choices": { "a": "Thận trọng hơn là tự phát", "b": "Tự phát hơn là thận trọng" }
+  }
+]
